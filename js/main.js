@@ -119,8 +119,16 @@ function closeProject(){
     briefOverlay.classList.add('show');
     briefStep1.classList.add('active'); briefStep2.classList.remove('active');
   }
-  document.getElementById('briefBtn').addEventListener('click', openBrief);
-  document.getElementById('briefBtn2').addEventListener('click', openBrief);
+  const briefBtn = document.getElementById("briefBtn");
+const briefBtn2 = document.getElementById("briefBtn2");
+
+if (briefBtn) {
+    briefBtn.addEventListener("click", openBrief);
+}
+
+if (briefBtn2) {
+    briefBtn2.addEventListener("click", openBrief);
+}
 
   document.querySelectorAll('#briefChoices button').forEach(b => {
     b.addEventListener('click', () => {
