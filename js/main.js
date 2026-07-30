@@ -1,4 +1,10 @@
+// Always start from top
+if ("scrollRestoration" in history) {
+    history.scrollRestoration = "manual";
+}
 
+window.scrollTo(0, 0);
+  
   // ---------- Loader ----------
   (function(){
     const loader = document.getElementById('loader');
@@ -635,3 +641,29 @@ function animateGlow(time){
 }
 
 requestAnimationFrame(animateGlow);
+
+const music = document.getElementById("bgMusic");
+const widget = document.getElementById("spotifyWidget");
+
+music.volume = 0.5;
+
+widget.addEventListener("click",()=>{
+
+    if(music.paused){
+
+        music.play();
+
+        widget.classList.add("playing");
+
+    }else{
+
+        music.pause();
+
+        widget.classList.remove("playing");
+
+    }
+
+});
+
+
+

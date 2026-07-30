@@ -6,14 +6,18 @@
 <title>Rachel Agrawal — Fullstack Developer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
-
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 </head>
 <body>
 
 <div id="loader">
-  <div class="lname">Rachel Agrawal</div>
+ <h1 class="loader-name">
+    <span class="white">RACHEL</span>
+    <span class="green">AGRAWAL</span>
+</h1>
   <div class="lpct" id="lpct">0%</div>
   <div class="lbar" id="lbar"></div>
 </div>
@@ -433,7 +437,22 @@ into elegant software solutions.</p>
     </div>
   </div>
 </section>
+<div class="spotify-widget" id="spotifyWidget">
 
+    <img src="images/resonance.jpeg" class="cover">
+
+    <div class="song-details">
+        <span class="song-title">Timeless</span>
+        <span class="song-artist">The Weeknd, Playboi Carti</span>
+    </div>
+
+    <i class="fa-brands fa-spotify spotify-logo"></i>
+
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="music/timeless.mp3" type="audio/mp3">
+</audio>
 <section id="faq" style="background:var(--surface-alt);">
   <div class="wrap">
     <div class="section-label">💬 FAQ</div>
@@ -634,11 +653,7 @@ into elegant software solutions.</p>
 
         </div>
 
-        <div>
-
-            Designed & Developed by Rachel
-
-        </div>
+        
 
         <button
             id="backToTop"
